@@ -1,0 +1,20 @@
+.admin-page {
+    min-height: 100vh;
+    background: var(--bg-dark);
+}
+
+.admin-content {
+    padding-top: 120px;
+}
+
+.admin-content h1 {
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 16px;
+    color: var(--accent);
+}
+
+.admin-content p {
+    font-size: 18px;
+    color: var(--text-secondary);
+}

@@ -1,0 +1,24 @@
+.watch-page {
+    min-height: 100vh;
+    background: var(--bg-dark);
+}
+
+.page-content {
+    padding-top: 120px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-left: 4%;
+    padding-right: 4%;
+    padding-bottom: 100px;
+}
+
+.page-content h1 {
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.page-content p {
+    font-size: 18px;
+    color: var(--text-secondary);
+}

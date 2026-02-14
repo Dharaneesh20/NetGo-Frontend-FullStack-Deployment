@@ -1,0 +1,33 @@
+.home {
+    min-height: 100vh;
+    background: var(--bg-dark);
+}
+
+.loading-container {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.loader {
+    width: 50px;
+    height: 50px;
+    border: 3px solid var(--bg-card);
+    border-top-color: var(--primary);
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.rows-container {
+    margin-top: -150px;
+    position: relative;
+    z-index: 10;
+    padding-bottom: 50px;
+}
